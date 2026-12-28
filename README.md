@@ -2,6 +2,11 @@
 
 A full-stack web application designed for jewellery shops to generate GST-compliant bills, manage live gold/silver rates, track invoice history, and view detailed sales reports.
 
+## 📸 Application Preview
+
+![Maa Vindhyavasini Jewellers Billing Interface](jewellery-frontend/public/dashboard.png)
+
+
 ## ✨ Key Features
 
 * **🧾 Smart Billing (`BillingTab`):** Automatic calculation of net weight, making charges, and 3% GST with real-time total updates.
